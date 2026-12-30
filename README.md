@@ -90,7 +90,7 @@ The project structure is as follows:
 For any questions, feedback, or contributions, please contact:
 
 - Email: dalronj.robertson@gmail.com
-- Github: [AGuyNamedDJ](https://github.com/AGuyNamedDJ)
+- Github: [dalronrobertson](https://github.com/dalronrobertson)
 - LinkedIn: [Dalron J. Robertson](https://www.linkedin.com/in/dalronjrobertson/)
 - Website: [dalronjrobertson.com](https://dalronjrobertson.com)
 - YouTube: [AGNDJ](https://youtube.com/@AGNDJ)
